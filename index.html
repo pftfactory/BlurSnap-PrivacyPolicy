@@ -1,62 +1,157 @@
 <!doctype html>
 <html lang="ja">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="BlurSnapのプライバシーポリシー。写真や顔の端末内処理、復元用の下書き、位置情報、共有、削除について説明します。">
-<title>BlurSnap プライバシーポリシー | Privacy Policy</title>
-<style>
-:root {color-scheme:light dark;font:112.5%/1.8 system-ui,sans-serif}
-body {max-width:42rem;margin:auto;padding:1rem;overflow-wrap:anywhere}
-article {padding:1rem 0 3rem;border-top:1px solid}
-h1,h2 {line-height:1.4} h1 {font-size:1.75rem} h2 {font-size:1.25rem;margin-top:2rem}
-a {display:inline-block;padding:.6rem 0;margin-right:1rem}
-</style>
-<nav><a href="#ja">日本語</a><a href="#en" lang="en">English</a></nav>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>プライバシーポリシー | BlurSnap</title>
+  <meta name="description" content="BlurSnapのプライバシーポリシー（写真の処理・復元用の下書き・位置情報・削除方法）" />
+  <style>
+    :root { color-scheme: light dark; }
+    body{
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP",
+                   "Yu Gothic", "Meiryo", sans-serif;
+      line-height: 1.75;
+      margin: 0;
+      padding: 0;
+    }
+    header, main, footer{
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 18px;
+    }
+    header{ padding-top: 36px; padding-bottom: 12px; }
+    h1{ font-size: 1.7rem; margin: 0 0 8px; }
+    .subtitle{ opacity: .8; margin: 0; font-size: .95rem; }
+    h2{ margin-top: 28px; font-size: 1.2rem; border-left: 4px solid currentColor; padding-left: 10px; }
+    ul{ padding-left: 1.2rem; }
+    .note{
+      padding: 12px 14px;
+      border: 1px solid rgba(127,127,127,.35);
+      border-radius: 12px;
+      background: rgba(127,127,127,.08);
+      margin: 14px 0;
+    }
+    footer{ padding-top: 10px; padding-bottom: 36px; font-size: .9rem; opacity: .8; }
+    a{ word-break: break-word; }
+
+    h3{font-size:1.04rem;margin:20px 0 6px}
+    p,ul{margin:8px 0 14px}
+    li+li{margin-top:6px}
+    nav a,.note a{display:inline-flex;align-items:center;min-height:44px}
+    nav{float:right;margin-left:14px}
+    header{display:flow-root}
+    header+main,article>div{padding-top:10px}
+    #en{border-top:1px solid rgba(127,127,127,.35);margin-top:36px;padding-top:36px}
+    article:lang(en){overflow-wrap:anywhere}
+    @media(max-width:640px){h1{font-size:1.45rem}nav{float:none;margin:0}header{padding-top:10px}}
+  </style>
+</head>
+<body>
+<header id="ja"><nav><a href="#en" lang="en">English</a></nav><h1>プライバシーポリシー<wbr>（Privacy Policy）</h1><p class="subtitle">対象アプリ：BlurSnap</p></header>
 <main>
-<article id="ja" lang="ja">
-<h1>BlurSnap プライバシーポリシー</h1>
-<p>制定日 2026年1月3日<br>改訂日 2026年12月17日</p>
+<article lang="ja"><p>BlurSnap（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、以下の方針に基づいて情報を取り扱います。</p>
+<h2>1. 取り扱う情報について</h2>
+<h3>(1) 端末内の写真・画像</h3>
+<p><strong>BlurSnapは選択・撮影した写真を端末内で処理します。</strong></p>
+<h3>(2) 顔・目・ナンバープレートの情報</h3>
+<p>顔やナンバープレートの位置、目の輪郭などを検出し、マスクや目の編集に使います。</p>
+<ul>
+<li>個人の識別、追跡、広告、AIの学習には使いません。</li>
+<li>写真や検出結果を開発者や解析サービスに送信しません。</li>
+<li>下書きに残る情報と削除の時期は、<a href="#retention-ja">第4項</a>をご覧ください。</li>
+</ul>
+<h3>(3) お問い合わせ時の情報</h3>
+<p>お問い合わせは任意です。アプリからのメールにはアプリ名やバージョンが入力されることがあります。送信するとメールアドレスと送信内容が開発者に届き、対応に使用します。</p>
+<h2>2. 情報の利用目的と端末の権限</h2>
+<h3>(1) 撮影・保存と位置情報の利用</h3>
+<p>カメラは撮影、写真への追加は保存、位置情報はGPS削除がオフのときに加工画像に撮影場所を記録するために使います。位置情報なしでも撮影できます。権限は端末の「設定」で変更できます。</p>
+<h3>(2) 撮影原本と加工画像の違い</h3>
+<ul>
+<li>カメラで撮影した原本は、保存時や共有画面を開く前に「写真」に追加されます。共有を取り消しても残り、撮影場所を含む場合があります。</li>
+<li><strong>GPS削除（初期設定はオン）は加工画像だけに適用します。</strong>オフの場合、有効な緯度・経度や高度を引き継ぐことがあります。</li>
+<li>既存写真や撮影原本は変更しません。画像に写った住所や顔などは別途ご確認ください。</li>
+</ul>
+<h2>3. 第三者への提供と共有先</h2>
+<p>共有先に渡すのは加工画像です。</p>
+<p>「写真」やiCloud、共有先に保存されたコピーは各サービスの設定や方針に従います。削除は各保存先で行ってください。</p>
+<p>外部リンクを開くとリンク先のプライバシーポリシーが適用されます。</p>
+<h2 id="retention-ja">4. データの保存と保持期間</h2>
+<h3>(1) 復元用の下書き</h3>
 <p>下書きに関する説明は、編集内容の復元機能を搭載したバージョンのBlurSnapに適用されます。</p>
-<h2>写真・顔・ナンバーの処理</h2>
-<p>BlurSnapは選択・撮影した写真を端末内で処理します。顔やナンバープレートの位置、目の輪郭などを検出し、マスクや目の編集に使います。個人の識別、追跡、広告、AIの学習には使いません。写真や検出結果を開発者や解析サービスに送信しません。</p>
-<h2>復元用の下書き</h2>
-<p>写真への追加権限の確認・拒否時や一括保存の中断時などに、作業を復元するため、端末内に1件（最大5枚）の下書きを作ります。端末のデータ保護を使い、バックアップから除外します。元画像、加工画像、未保存の撮影原本、マスクの位置と履歴、適用した目の編集に必要な顔の位置や目の輪郭、透かし、出力設定などを含みます。GPS削除がオンでも、復元後に設定を変更できるよう、位置情報が残る場合があります。</p>
-<h2>復元期限と下書きの削除</h2>
-<p>最初の一時保存から24時間で復元できなくなり、編集や再起動では延長しません。保存・共有で作業を終えたときや「変更を破棄」を選んだときに削除します。一括保存では保存に成功した分を順に除きます。期限切れのファイルはアプリが処理できる時点で削除します。停止中は次回の起動・復帰時になり、破損や削除エラーで残ることがあります。画面上の編集は期限後も続けられます。</p>
-<h2>撮影原本とGPS削除</h2>
-<p>カメラで撮影した原本は、保存時や共有画面を開く前に「写真」に追加されます。共有を取り消しても残り、撮影場所を含む場合があります。GPS削除（初期設定はオン）は加工画像だけに適用します。オフの場合、有効な緯度・経度や高度を引き継ぐことがあります。既存写真や撮影原本は変更しません。画像に写った住所や顔などは別途ご確認ください。</p>
-<h2>共有先と一時ファイル</h2>
-<p>共有先に渡すのは加工画像です。共有用の一時ファイルは共有完了・キャンセル・失敗時に削除し、中断などで残ったものは次回の起動・復帰時などに回収します。「写真」やiCloud、共有先に保存されたコピーは各サービスの設定や方針に従います。削除は各保存先で行ってください。</p>
-<h2>権限と保存設定</h2>
-<p>カメラは撮影、写真への追加は保存、位置情報はGPS削除がオフのときに加工画像に撮影場所を記録するために使います。位置情報なしでも撮影できます。権限は端末の「設定」で変更できます。透かしなどの設定は変更するまで端末内に残ります。下書きなどの端末内のアプリデータをまとめて消すには、アプリを取り除くのではなく削除してください。</p>
-<h2>購入と外部サービス</h2>
-<p>Proの購入と復元にはAppleの決済サービスを使い、購入状態を確認します。開発者はカード番号を取得しません。外部リンクを開くとリンク先のプライバシーポリシーが適用されます。</p>
-<h2>お問い合わせ・削除のご依頼</h2>
-<p>お問い合わせは任意です。アプリからのメールにはアプリ名やバージョンが入力されることがあります。送信するとメールアドレスと送信内容が開発者に届き、対応に使用します。メールの削除依頼やプライバシーに関するご質問は次の窓口へお送りください。端末内の下書きは開発者から削除できません。</p>
-<a href="mailto:info@pftfactory.deca.jp">info@pftfactory.deca.jp</a>
+<p>写真への追加権限の確認・拒否時や一括保存の中断時などに、作業を復元するため、端末内に1件（最大5枚）の下書きを作ります。端末のデータ保護を使い、バックアップから除外します。</p>
+<ul>
+<li>元画像、加工画像、未保存の撮影原本、マスクの位置と履歴、適用した目の編集に必要な顔の位置や目の輪郭、透かし、出力設定などを含みます。</li>
+<li>GPS削除がオンでも、復元後に設定を変更できるよう、位置情報が残る場合があります。</li>
+</ul>
+<h3>(2) 復元期限と削除</h3>
+<div class="note"><strong>最初の一時保存から24時間で復元できなくなり、編集や再起動では延長しません。</strong>画面上の編集は期限後も続けられます。</div>
+<ul>
+<li>保存・共有で作業を終えたときや「変更を破棄」を選んだときに削除します。一括保存では保存に成功した分を順に除きます。</li>
+<li>期限切れのファイルはアプリが処理できる時点で削除します。停止中は次回の起動・復帰時になり、破損や削除エラーで残ることがあります。</li>
+</ul>
+<h3>(3) 共有用の一時ファイル</h3>
+<p>共有用の一時ファイルは共有完了・キャンセル・失敗時に削除し、中断などで残ったものは次回の起動・復帰時などに回収します。</p>
+<h3>(4) 端末内の設定とデータの削除</h3>
+<p>透かしなどの設定は変更するまで端末内に残ります。下書きなどの端末内のアプリデータをまとめて消すには、アプリを取り除くのではなく削除してください。</p>
+<h2>5. 課金・購入について</h2>
+<p>Proの購入と復元にはAppleの決済サービスを使い、購入状態を確認します。開発者はカード番号を取得しません。</p>
+<h2>6. お問い合わせ・削除のご依頼</h2>
+<p>メールの削除依頼やプライバシーに関するご質問は次の窓口へお送りください。端末内の下書きは開発者から削除できません。</p>
+<div class="note"><strong>開発者連絡先</strong><br><a href="mailto:info@pftfactory.deca.jp">info@pftfactory.deca.jp</a></div>
+<h2>7. 制定日・改訂日</h2>
+<p>制定日 2026年1月3日<br>改訂日 2026年12月17日</p>
 </article>
-<article id="en" lang="en">
-<h1>BlurSnap Privacy Policy</h1>
-<p>First published January 3, 2026<br>Revised December 17, 2026</p>
+<article id="en" lang="en"><nav><a href="#ja" lang="ja">日本語</a></nav><h1>Privacy Policy</h1><p class="subtitle">App: BlurSnap</p><p>BlurSnap respects your privacy. This policy explains how the app handles your information.</p>
+<h2>1. Information we handle</h2>
+<h3>(1) Photos on your device</h3>
+<p><strong>BlurSnap processes selected and captured photos on your device.</strong></p>
+<h3>(2) Face, eye and license plate data</h3>
+<p>It detects face and license plate positions and eye contours to apply masks and eye edits.</p>
+<ul>
+<li>It does not use these data for identification, tracking, advertising or AI training, or send them to the developer or analytics services.</li>
+<li>See <a href="#retention-en">Section 4</a> for what a draft stores and when it is deleted.</li>
+</ul>
+<h3>(3) Support requests</h3>
+<p>Contact is optional. Support emails may include a prefilled app name and version. If you send a message, the developer receives your email address and message to respond to your inquiry.</p>
+<h2>2. How we use information and device permissions</h2>
+<h3>(1) Camera, Photos and location access</h3>
+<p>Camera access enables capture, add access saves images to Photos, and optional location access records the capture location in edited photos when GPS removal is off. Change permissions in device Settings.</p>
+<h3>(2) Camera originals and edited copies</h3>
+<ul>
+<li>Camera originals are added to Photos when you save or before the share sheet opens. They may include location and remain even if you cancel sharing.</li>
+<li><strong>GPS removal is on by default and applies only to edited output.</strong> When off, valid coordinates and altitude may be included.</li>
+<li>Existing photos and camera originals are unchanged. Check the image itself for visible addresses and faces.</li>
+</ul>
+<h2>3. Sharing and third-party services</h2>
+<p>Only the edited image is offered for sharing.</p>
+<p>Photos, iCloud and recipients manage their own copies under their settings and policies. Delete copies at their destination.</p>
+<p>External sites apply their own privacy policies when you open a link.</p>
+<h2 id="retention-en">4. Data storage and retention</h2>
+<h3>(1) Recovery draft</h3>
 <p>The sections on drafts apply to versions of BlurSnap that support edit recovery.</p>
-<h2>Photos, faces and plates</h2>
-<p>BlurSnap processes selected and captured photos on your device. It detects face and license plate positions and eye contours to apply masks and eye edits. It does not use these data for identification, tracking, advertising or AI training, or send them to the developer or analytics services.</p>
-<h2>Recovery draft</h2>
-<p>When Photos access is requested or denied, or a batch save is interrupted, BlurSnap may keep one recovery draft (up to five photos) on this device. It uses device data protection and excludes the draft from backups. It may contain source and edited images, an unsaved camera original, mask positions and history, face positions and eye contours needed for applied eye edits, watermarks and export settings. Location may remain in the draft even with GPS removal on so you can change the setting after recovery.</p>
-<h2>Recovery period and deletion</h2>
-<p>Recovery ends 24 hours after the first draft save. Editing or reopening the app does not extend it. BlurSnap deletes the draft when saving or sharing ends the session or you choose Discard Changes. A batch save removes successful items as it proceeds. Expired files are deleted when the app can run, including on next launch or return. Damaged files or failed deletions may leave data on the device. You can continue editing on screen after expiry.</p>
-<h2>Camera originals and GPS removal</h2>
-<p>Camera originals are added to Photos when you save or before the share sheet opens. They may include location and remain even if you cancel sharing. GPS removal is on by default and applies only to edited output. When off, valid coordinates and altitude may be included. Existing photos and camera originals are unchanged. Check the image itself for visible addresses and faces.</p>
-<h2>Sharing and temporary files</h2>
-<p>Only the edited image is offered for sharing. BlurSnap removes its temporary file after completion, cancellation or failure and checks for leftovers on launch or return after interruptions. Photos, iCloud and recipients manage their own copies under their settings and policies. Delete copies at their destination.</p>
-<h2>Permissions and preferences</h2>
-<p>Camera access enables capture, add access saves images to Photos, and optional location access records the capture location in edited photos when GPS removal is off. Change permissions in device Settings. Preferences such as watermark text remain locally until changed. To erase local app data including drafts, delete the app instead of offloading it.</p>
-<h2>Purchases and external services</h2>
-<p>Apple handles Pro purchases and restores. BlurSnap checks your entitlement. The developer does not receive your card number. External sites apply their own privacy policies when you open a link.</p>
-<h2>Contact and deletion requests</h2>
-<p>Contact is optional. Support emails may include a prefilled app name and version. If you send a message, the developer receives your email address and message to respond to your inquiry. Contact us below about privacy or to request email deletion. The developer cannot delete drafts on your device.</p>
-<a href="mailto:info@pftfactory.deca.jp">info@pftfactory.deca.jp</a>
+<p>When Photos access is requested or denied, or a batch save is interrupted, BlurSnap may keep one recovery draft (up to five photos) on this device. It uses device data protection and excludes the draft from backups.</p>
+<ul>
+<li>It may contain source and edited images, an unsaved camera original, mask positions and history, face positions and eye contours needed for applied eye edits, watermarks and export settings.</li>
+<li>Location may remain in the draft even with GPS removal on so you can change the setting after recovery.</li>
+</ul>
+<h3>(2) Recovery period and deletion</h3>
+<div class="note"><strong>Recovery ends 24 hours after the first draft save. Editing or reopening the app does not extend it.</strong> You can continue editing on screen after expiry.</div>
+<ul>
+<li>BlurSnap deletes the draft when saving or sharing ends the session or you choose Discard Changes. A batch save removes successful items as it proceeds.</li>
+<li>Expired files are deleted when the app can run, including on next launch or return. Damaged files or failed deletions may leave data on the device.</li>
+</ul>
+<h3>(3) Temporary files for sharing</h3>
+<p>BlurSnap removes its temporary file after completion, cancellation or failure and checks for leftovers on launch or return after interruptions.</p>
+<h3>(4) Preferences and deleting local data</h3>
+<p>Preferences such as watermark text remain locally until changed. To erase local app data including drafts, delete the app instead of offloading it.</p>
+<h2>5. Purchases and restores</h2>
+<p>Apple handles Pro purchases and restores. BlurSnap checks your entitlement. The developer does not receive your card number.</p>
+<h2>6. Contact and deletion requests</h2>
+<p>Contact us below about privacy or to request email deletion. The developer cannot delete drafts on your device.</p>
+<div class="note"><strong>Developer contact</strong><br><a href="mailto:info@pftfactory.deca.jp">info@pftfactory.deca.jp</a></div>
+<h2>7. Publication and revision dates</h2>
+<p>First published January 3, 2026<br>Revised December 17, 2026</p>
 </article>
 </main>
-<footer>© BlurSnap</footer>
-</html>
+<footer><p>© BlurSnap</p></footer>
+</body></html>
